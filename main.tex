@@ -11,8 +11,15 @@
 \begin{document}
 
 \input{sections/heading}
-\input{sections/education}
-\input{sections/experience}
+\ifcv
+    % The CV keeps the academic order: education first.
+    \input{sections/education}
+    \input{sections/experience}
+\else
+    % The resume leads with experience, where a skim starts.
+    \input{sections/experience}
+    \input{sections/education}
+\fi
 \input{sections/skills}
 \ifcv
     \input{sections/projects}
