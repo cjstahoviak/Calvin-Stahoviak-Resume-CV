@@ -14,6 +14,12 @@
 \newif\ifcv
 \ifdefined\buildcv \cvtrue \fi
 
+% PDF title and author, shown in browser tabs and file previews.
+\hypersetup{
+  pdfauthor={Calvin Stahoviak},
+  pdftitle={Calvin Stahoviak: \ifcv CV\else Resume\fi},
+}
+
 % Write each entry once and mark only what differs between the versions:
 %   \cvonly{...}             CV only
 %   \resumeonly{...}         resume only
