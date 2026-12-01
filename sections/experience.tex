@@ -17,10 +17,20 @@
         {Aug. 2026 -- Present}
     \resumeItemListStart
         \resumeItem{
-            Own computer vision (detection, tracking, localization) for robotic automated-assembly systems, and support vision work across other robotics and AI research projects.
+            Own computer vision (detection, tracking, localization) for
+            robotic automated-assembly systems.
         }
         \resumeItem{
-            Contribute to funded research in AI-driven robotic assembly, adversarial ML, and RL-based quadrotor control.
+            Build dual-arm robot simulation and manipulator-control
+            infrastructure for AI-driven assembly (ROS~2, C++).
+        }
+        \resumeItem{
+            Develop deep reinforcement learning policies for
+            multi-behavior quadrotor control in Isaac Sim (PyTorch).
+        }
+        \resumeItem{
+            Simulate quadrotors to collect data and evaluate YOLO
+            detectors for adversarial machine learning research.
         }
         \resumeItem{
             Secured \$15K in internal funding to lead a time-series
@@ -32,16 +42,18 @@
         {June 2024 -- Aug. 2026}
     \resumeItemListStart
         \resumeItem{
-            Designed an outdoor reliability benchmark for camera-based hand-sign recognition on a quadruped robot \pubcite{stocco2026reliability}.
+            Built an outdoor hand-sign recognition benchmark on a quadruped
+            robot (ROS~2, PyTorch, YOLO); showed distance matters more than
+            viewing angle, and large pretrained models don't reliably beat
+            task-specific ones \pubcite{stocco2026reliability}.
         }
         \resumeItem{
             Developed and trained a physics-informed neural network that rapidly identifies the linear and rotational constraints on an object's motion for robotic manipulation, with under 1\textdegree{} of error on three real mechanisms \pubcite{kim2026perceived}.
         }
         \cvonly{\resumeItem{
-            Developed an end-to-end, multi-behavior reinforcement learning policy for quadrotor control.
-        }}
-        \cvonly{\resumeItem{
-            Developed a computer vision pipeline to track small objects across multiple video feeds simultaneously.
+            Developed a computer vision pipeline that tracks small objects
+            across multiple video feeds simultaneously and reads them with
+            OCR (OpenCV, ROS~2, C++).
         }}
     \resumeItemListEnd
 
@@ -53,13 +65,19 @@
         {Aug. 2023 -- Dec. 2025}
     \resumeItemListStart
         \resumeItem{
-            Designed, built, and wrote the full software stack for two mobile manipulators; developed dynamic admittance control and optimal coordinated planning for autonomous cooperative transport \pubcite{stahoviak2026dynamic}.
+            Built two mobile manipulators and their ROS~2 stack (C++,
+            Python); developed dynamic admittance control and coordinated
+            planning for grasp-free transport, beating static-admittance
+            and position baselines in hardware
+            \pubcite{stahoviak2026dynamic}.
         }
         \cvonly{\resumeItem{
             Development spanned mechanical prototyping and assembly, manipulator integration, SLAM-based localization, and pose-estimation pipelines.
         }}
         \resumeItem{
-            Led two undergraduate researchers: set the project roadmap, assigned tasks, and delivered milestones to advisors.
+            Led two undergraduate researchers (roadmap, tasks, milestones),
+            both co-authors on the resulting paper
+            \pubcite{stahoviak2026dynamic}.
         }
     \resumeItemListEnd
 
@@ -70,15 +88,20 @@
         {Research and Development Undergraduate Intern}
         {Apr. 2019 -- Aug. 2022}
     \resumeItemListStart
-        \cvresume{\resumeItem{
+        \cvonly{\resumeItem{
             Implemented low-level PID control for skid-steer mobile robots using MATLAB, Arduino, and Raspberry Pi, integrated with ROS.
-        }}{\resumeItem{
-            Implemented low-level PID control for skid-steer mobile robots in MATLAB and Arduino, integrated with ROS.
         }}
         \cvresume{\resumeItem{
-            Developed a novel RGBD-based detection, segmentation, and localization ROS package with custom YOLO models, OpenCV filters, CUDA acceleration, and custom ROS messaging, estimating object centroids faster than the camera's 30\,Hz frame rate on a single GPU \pubcite{young2024rapid}.
+            Developed a novel RGBD-based detection, segmentation, and
+            localization ROS package in C++ with custom CUDA kernels,
+            custom YOLO models, OpenCV filters, and custom ROS messaging,
+            estimating object centroids faster than the camera's 30\,Hz
+            frame rate on a single GPU \pubcite{young2024rapid}.
         }}{\resumeItem{
-            Developed a novel RGBD-based detection, segmentation, and localization ROS package using YOLO and OpenCV, with CUDA acceleration running it in real time on a single GPU \pubcite{young2024rapid}.
+            Developed a novel RGBD-based detection, segmentation, and
+            localization ROS package in C++ with custom CUDA kernels, YOLO,
+            and OpenCV, running in real time on a single GPU
+            \pubcite{young2024rapid}.
         }}
     \resumeItemListEnd
     \resumeSubHeadingListEnd
