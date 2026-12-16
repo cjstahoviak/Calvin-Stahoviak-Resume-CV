@@ -42,7 +42,12 @@ jobs:
 
       - name: Install TeX Live
         # cm-super supplies the same Type 1 fonts Overleaf uses.
+        # The runner image also lists Microsoft's package server, which
+        # this build never uses. When that server refuses a request,
+        # apt-get update fails the build, so drop it first.
         run: |
+          { grep -rlE 'packages\.microsoft\.com' /etc/apt/sources.list.d/ \
+            || true; } | xargs -r sudo rm -f
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends \
             texlive-latex-base texlive-latex-recommended \
