@@ -16,22 +16,36 @@
         {Member of Technical Staff (Robotics \& Computer Vision)}
         {Aug. 2026 -- Present}
     \resumeItemListStart
+        \cvresume{\resumeItem{
+            Own computer vision for robotic automated assembly:
+            multi-camera segmentation, tracking, and OCR of small objects
+            (C++, OpenCV, ROS~2, NATS).
+        }}{\resumeItem{
+            Own computer vision for robotic assembly: multi-camera
+            tracking and OCR (C++, OpenCV, ROS~2, NATS).
+        }}
         \resumeItem{
-            Own computer vision (detection, tracking, localization) for
-            robotic automated-assembly systems.
+            Build the Gazebo simulation of a dual-arm robot driven by a
+            tool-calling LLM agent (ROS~2): arm control, simulated cameras,
+            and PSYONIC Ability Hands; helped port the perception pipeline.
         }
-        \resumeItem{
-            Build dual-arm robot simulation and manipulator-control
-            infrastructure for AI-driven assembly (ROS~2, C++).
-        }
-        \resumeItem{
-            Develop deep reinforcement learning policies for
-            multi-behavior quadrotor control in Isaac Sim (PyTorch).
-        }
-        \resumeItem{
-            Simulate quadrotors to collect data and evaluate YOLO
-            detectors for adversarial machine learning research.
-        }
+        \cvresume{\resumeItem{
+            Train deep reinforcement learning policies for quadrotor
+            tracking, hovering, and intercept in MuJoCo (PyTorch, JAX/Brax);
+            substantially extended the team's fast NumPy simulator.
+        }}{\resumeItem{
+            Train deep RL policies for quadrotor tracking, hovering, and
+            intercept in MuJoCo (PyTorch, JAX/Brax).
+        }}
+        \cvresume{\resumeItem{
+            Extend a black-box evaluation pipeline for vision models with
+            new synthetic data generation, experiments, and metrics,
+            including sensitivity to adversarial patterns; write
+            model-comparison reports.
+        }}{\resumeItem{
+            Extend black-box evaluation of vision models with synthetic
+            data, new metrics, and adversarial-pattern tests.
+        }}
         \resumeItem{
             Secured \$15K in internal funding to lead a time-series
             forecasting project using the TimesFM foundation model.
@@ -94,14 +108,16 @@
         \cvresume{\resumeItem{
             Developed a novel RGBD-based detection, segmentation, and
             localization ROS package in C++ with custom CUDA kernels,
-            custom YOLO models, OpenCV filters, and custom ROS messaging,
-            estimating object centroids faster than the camera's 30\,Hz
-            frame rate on a single GPU \pubcite{young2024rapid}.
+            custom YOLO models trained on curated datasets, OpenCV
+            filters, and custom ROS messaging, estimating object centroids
+            faster than the camera's 30\,Hz frame rate on a single GPU;
+            it supported two papers \pubcite{young2024rapid},
+            \pubcite{kim2026perceived}.
         }}{\resumeItem{
             Developed a novel RGBD-based detection, segmentation, and
             localization ROS package in C++ with custom CUDA kernels, YOLO,
-            and OpenCV, running in real time on a single GPU
-            \pubcite{young2024rapid}.
+            and OpenCV, running in real time on a single GPU and supporting
+            two papers \pubcite{young2024rapid}, \pubcite{kim2026perceived}.
         }}
     \resumeItemListEnd
     \resumeSubHeadingListEnd
